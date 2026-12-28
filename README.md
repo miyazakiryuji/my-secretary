@@ -199,6 +199,29 @@ estimates＝見積もりと実績／intake＝議事録・画像・ぜんぶ投�
 
 ## 更新のしかた（すでに使っている人）
 
+### v1.4.0 までを入れている人へ（最初の1回だけ）
+
+**2026年12月28日より前に my-secretary を入れた人だけが対象です。これから新しく入れる人には関係ありません。**
+
+2026年12月28日に、このプラグインの配布元を作り直しました。そのため、v1.4.0 までを入れている人が更新すると、
+次の表示が出て止まります。いま入っている秘書は、そのまま使えます。
+
+> Not updated: this GitHub address may belong to somebody else now.
+
+ターミナルで次の3行を、上から順に実行すると直ります。配布元の登録を外して、入れ直す手順です。
+
+```
+claude plugin marketplace remove my-secretary
+claude plugin marketplace add miyazakiryuji/my-secretary
+claude plugin install my-secretary@my-secretary
+```
+
+終わったら **Claude を再起動**して、秘書フォルダを開き、`/my-secretary:update` を実行してください。
+タスク・日報・秘書の記憶などの記録は、あなたの秘書フォルダにあります。この手順では消えません。
+次からは、下の「ふだんの更新」で更新できます。
+
+### ふだんの更新
+
 プラグインが新しくなったら、**2ステップ**で今の秘書に取り込めます。
 記録も秘書の人格・キャラ設定も、そのまま残ります。
 
